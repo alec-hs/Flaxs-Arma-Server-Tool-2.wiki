@@ -1,0 +1,3 @@
+# FAST2 Wiki
+
+This Wiki will contain most of the information needed to help you out with tasks in FAST. The contents of the Wiki will refer mostly to the functionality of FAST and not the setup of Arma 3's Server parameters and config options. If you need help with that the best places are [this BI Forums thread](https://forums.bohemia.net/forums/topic/139003-tutorial-installation-configuration-of-arma3-dedicated-server/) and the [BI Wiki](https://community.bistudio.com/wiki/Arma_3_Dedicated_Server).
