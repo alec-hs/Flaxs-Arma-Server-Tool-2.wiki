@@ -1,4 +1,4 @@
-FAST uses a 4 decimal versioning system which is explained below. Please included the version no in any bug reporting. The first public release of FAST2 is version 2.0.1.0 (A.B.C.D).
+FAST uses a 4 decimal version system which is explained below. Please included the version no in any bug reporting. The first public release of FAST2 is version 2.0.1.0 (A.B.C.D).
 
 * **A –** Major Version (FAST 1 or 2)
 
