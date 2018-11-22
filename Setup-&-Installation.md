@@ -1,4 +1,3 @@
-## Setup & Installation
 
 This page will guide you through the setup and installation of FAST and suggest best practices. To start with you will need to download the latest version from [here](https://deploy.kestrelstudios.co.uk/updates/FAST2/FAST2-latest.zip).
 
