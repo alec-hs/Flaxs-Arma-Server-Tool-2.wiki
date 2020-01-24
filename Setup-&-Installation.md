@@ -3,7 +3,10 @@ This page will guide you through the setup and installation of FAST and suggest 
 
 ***
 
+
 ### Suggested File Structure
+
+Below is a suggested file structure that could be anywhere in Windows - we use a Games and a Tools folder either on C:\ Drive or a separate drive if available. 
 
          ↳Games
 
@@ -23,6 +26,8 @@ This page will guide you through the setup and installation of FAST and suggest 
 ### New Install/ Moving From FAST 1.x
 
 Currently there is no way to migrate from FAST 1.x to 2.x as it uses different config setups. You will have to re-import mods and setup server profiles manually. 
+
+You will need a Steam API Key for FAST to work - you can set one up [here](https://steamcommunity.com/dev/apikey). You can enter anything in the domain field if you do not own your own domain. 
 
 1. Download the file from above.
 2. Unzip the contents into the folder where you want FAST installed.
