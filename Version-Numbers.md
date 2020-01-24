@@ -4,6 +4,6 @@ FAST uses a 4 decimal version system which is explained below. Please included t
 
 * **B –** Feature Release (Feature additions or design changes)
 
-* **C –** Fix Release (Hotfixes or minor QOL additions)
+* **C –** Fix Release (Fixes or QOL additions)
 
-* **D –** Minor Additions (Non critical, minor changes)
+* **D –** Hotfix or Minor Additions (Small changes or quick fixes)
